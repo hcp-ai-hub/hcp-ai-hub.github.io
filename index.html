@@ -1,41 +1,276 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="UTF-8">
-<title>あなたのＨＰタイトル</title>
-<meta name="keywords" content="ページのキーワードA,B,C">
-<meta name="description" content="ページの説明">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="stylesheet" href="index.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>人中心フィジカルAI 実装研究ハブ | Human-Centered Physical AI Implementation Research Hub</title>
+  <meta name="description" content="産総研の技術研修制度を活用し、学生や企業エンジニアを短期的に受け入れ、人中心フィジカルAIの基礎技能習得を支援する「人中心フィジカルAI 実装研究ハブ」の紹介ページです。">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div id="outer">
-<header><div id="header-container"><div id="head-inner"><h1>あなたのＨＰタイトル</h1>
-<p class="description">あなたのＨＰの説明文</p></div></div>
-</header>
-<div id="content-wrapper">
-<main>
-<div id="inner">
-<h2>記事ページ見出し・大</h2>
-<p>文章あれこれ</p>
-<h3>記事ページ見出し・中</h3>
-<p>文章あれこれ</p>
-<h4>記事ページ見出し・小</h4>
-<p>文章あれこれ</p>
-</div>
-</main>
-<aside>
-<div id="middle-inner">
-<div class="side-title">menu</div>
-<div class="side">
-<ul>
-<li>記事ページへのリンク</li>
-<li>記事ページへのリンク</li>
-</ul>
-</div>
-</div>
-</aside>
-</div>
-<footer>© 2010 あなたのホームページ</footer>
-</div></body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="logo">
+        <span class="logo-mark">HCPAI</span>
+        <span class="logo-text">Hub</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="メニューを開く"><span></span></label>
+      <nav class="site-nav">
+        <a href="#background">背景</a>
+        <a href="#purpose">目的</a>
+        <a href="#activities">活動内容</a>
+        <a href="#flow">参加の流れ</a>
+        <a href="#faq">FAQ</a>
+        <a href="#team">チーム</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hero-eyebrow">AIST / 産業技術総合研究所</p>
+          <h1>人中心フィジカルAI<br>実装研究ハブ</h1>
+          <p class="hero-en">Human-Centered Physical AI Implementation Research Hub</p>
+          <p class="hero-lead">
+            実機ロボットに触れながら、人とロボットの協調・協働を支える<br class="pc-only">
+            フィジカルAIの基礎技能を身につける。<br>
+            学生・研究者・企業エンジニアのための短期受入プログラムです。
+          </p>
+          <div class="hero-buttons">
+            <a href="#activities" class="btn btn-primary">活動内容を見る</a>
+            <a href="https://github.com/hcp-ai-hub" class="btn btn-ghost" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+        <figure class="hero-visual">
+          <img src="img/hero.png" alt="ロボットアームを囲んで実装作業を行う参加者のイラスト">
+          <figcaption>※ 画像生成AIを用いて作成</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== Key facts ===== -->
+    <section class="facts">
+      <div class="container facts-grid">
+        <div class="fact">
+          <span class="fact-label">対象</span>
+          <span class="fact-value">学生・研究者・<br>企業エンジニア</span>
+        </div>
+        <div class="fact">
+          <span class="fact-label">標準受入期間</span>
+          <span class="fact-value"><strong>1–3</strong> か月程度</span>
+        </div>
+        <div class="fact">
+          <span class="fact-label">制度</span>
+          <span class="fact-value">産総研<br>技術研修制度</span>
+        </div>
+        <div class="fact">
+          <span class="fact-label">成果</span>
+          <span class="fact-value">GitHubで<br>一般公開</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Background ===== -->
+    <section id="background" class="section">
+      <div class="container">
+        <p class="section-eyebrow">Background</p>
+        <h2 class="section-title">背景</h2>
+        <div class="two-col">
+          <div class="card card-plain">
+            <h3>フィジカルAIへの注目と人材不足</h3>
+            <p>
+              AI技術をロボット制御や動作生成、環境認識などに適用する「フィジカルAI」への注目が高まり、
+              さまざまな分野への実装が検討されています。一方で、AIロボットを活用できる人材は社会全体で不足しており、
+              教育機関だけでなく企業においても人材育成が重要な課題となっています。
+            </p>
+          </div>
+          <div class="card card-plain">
+            <h3>実機ならではの習得の難しさ</h3>
+            <p>
+              フィジカルAIはロボット工学以外の分野の人にとって新たな入口となる一方、ハードウェアを扱う以上、
+              ロボットの操作・安全・構造・制御に関する専門的なノウハウが必要で、習得には多くの時間と労力を要します。
+              しかし、知財面や安全面の整理が必要なことから、外部人材を明示的に受け入れている機関は多くありません。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Purpose ===== -->
+    <section id="purpose" class="section section-tint">
+      <div class="container">
+        <p class="section-eyebrow">Purpose</p>
+        <h2 class="section-title">目的</h2>
+        <p class="section-lead">
+          産総研 ウェルビーイング実装研究センター 人協調AI・ロボティクス研究チームでは、
+          人とAIロボットの協調・協働を目指した<strong>人中心フィジカルAI</strong>の研究開発を行っています。
+          本ハブは、産総研の技術研修制度を活用して学生や企業エンジニア等を短期的に受け入れ、
+          次の2つを目指します。
+        </p>
+        <div class="purpose-grid">
+          <div class="purpose-item">
+            <span class="purpose-num">01</span>
+            <h3>人材育成</h3>
+            <p>実機ロボットを用いた実装を通じて、人中心フィジカルAIの基礎技能の習得を支援し、AIロボット人材の不足という課題の解決に貢献します。</p>
+          </div>
+          <div class="purpose-item">
+            <span class="purpose-num">02</span>
+            <h3>研究分野の発展</h3>
+            <p>多様な人材が参加し成果をオープンにすることで、人中心フィジカルAI分野の研究的発展を促進します。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Overview figure ===== -->
+    <section class="section">
+      <div class="container">
+        <p class="section-eyebrow">Overview</p>
+        <h2 class="section-title">ハブの全体像</h2>
+        <figure class="overview-figure">
+          <img src="img/overview.png" alt="人中心フィジカルAI実装研究ハブの概要図：学生・研究者・企業エンジニアが技術研修制度を通じて参加し、基礎技能習得、GitHub公開、継続連携につながる">
+          <figcaption>人中心フィジカルAI 実装研究ハブの概要（一部画像生成AIを用いて作成）</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== Activities ===== -->
+    <section id="activities" class="section section-tint">
+      <div class="container">
+        <p class="section-eyebrow">Activities</p>
+        <h2 class="section-title">活動内容</h2>
+        <div class="activity-grid">
+          <article class="card activity activity-blue">
+            <div class="activity-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c2.8.3 5 2.6 5 5.8"/></svg></div>
+            <h3>参加者</h3>
+            <p>参加者要件は産総研の技術研修制度に準じます。学生、研究者、企業エンジニア等を想定しています。標準受入期間は1–3か月程度です。</p>
+          </article>
+          <article class="card activity activity-green">
+            <div class="activity-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21h8"/><path d="M9 21v-4"/><path d="M9 17l3-7"/><path d="M12 10l6-3"/><circle cx="12" cy="10" r="1.6"/><path d="M18 7l1.5 3M18 7l2.5-1.5"/></svg></div>
+            <h3>基礎技能の習得</h3>
+            <p>産総研が所有するロボットシステムを用い、人中心フィジカルAIに関する既存技術の実装作業等を通じて、ロボットと人中心フィジカルAIの基礎技能を習得します。作業対象物の持参も可能です。</p>
+          </article>
+          <article class="card activity activity-navy">
+            <div class="activity-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/><path d="M10 9l-2 2 2 2M14 9l2 2-2 2"/></svg></div>
+            <h3>成果のGitHub公開</h3>
+            <p>コード、データセット、学習済みモデル、ドキュメントなどの最終成果物を、研修の最後にGitHubで一般公開することを必須としています。</p>
+            <a href="https://github.com/hcp-ai-hub" class="text-link" target="_blank" rel="noopener">github.com/hcp-ai-hub →</a>
+          </article>
+          <article class="card activity activity-orange">
+            <div class="activity-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 11l4-4 4 2 3-2 3 1 4-1 2 4"/><path d="M6 7v7l5 5 2-1 2 1 3-3 2-5"/><path d="M11 13l2 2M13 11l3 3"/></svg></div>
+            <h3>継続連携</h3>
+            <p>研修終了後も研究開発の継続を希望する場合、学生はRA（及び指導教員との共同研究）、企業は技術コンサルティングや共同研究契約への切り替えを議論します。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Flow ===== -->
+    <section id="flow" class="section">
+      <div class="container">
+        <p class="section-eyebrow">Flow</p>
+        <h2 class="section-title">参加の流れ</h2>
+        <ol class="flow">
+          <li class="flow-step">
+            <span class="flow-num">STEP 1</span>
+            <h3>技術研修として受入</h3>
+            <p>産総研の技術研修制度のもとで、大学・研究所・企業から参加者を受け入れます。</p>
+          </li>
+          <li class="flow-step">
+            <span class="flow-num">STEP 2</span>
+            <h3>実機での実装研修</h3>
+            <p>1–3か月程度、ロボットシステムを用いて既存技術の実装に取り組みます。</p>
+          </li>
+          <li class="flow-step">
+            <span class="flow-num">STEP 3</span>
+            <h3>成果をGitHubで公開</h3>
+            <p>コード・データセット・モデル・ドキュメントを研修最後に一般公開します。</p>
+          </li>
+          <li class="flow-step">
+            <span class="flow-num">STEP 4</span>
+            <h3>継続連携（希望者）</h3>
+            <p>RA、共同研究、技術コンサルティングなどへの移行を議論します。</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== FAQ (CSS-only accordion using details/summary) ===== -->
+    <section id="faq" class="section section-tint">
+      <div class="container container-narrow">
+        <p class="section-eyebrow">FAQ</p>
+        <h2 class="section-title">よくある質問</h2>
+        <details class="faq-item">
+          <summary>どのような人が参加できますか？</summary>
+          <p>参加者要件は産総研の技術研修制度に準じます。学生、研究者、企業エンジニア等の参加を想定しています。</p>
+        </details>
+        <details class="faq-item">
+          <summary>受入期間はどのくらいですか？</summary>
+          <p>標準的な受入期間は1–3か月程度です。</p>
+        </details>
+        <details class="faq-item">
+          <summary>自分の作業対象物を持ち込めますか？</summary>
+          <p>はい、作業対象物を持参していただいても構いません。ただし、最終成果物はGitHubでの一般公開が必須となります。</p>
+        </details>
+        <details class="faq-item">
+          <summary>何を公開する必要がありますか？</summary>
+          <p>コード、データセット、学習済みモデル、ドキュメントなどの最終成果物を、研修の最後にGitHubで一般公開していただきます。</p>
+        </details>
+        <details class="faq-item">
+          <summary>研修終了後も研究を続けられますか？</summary>
+          <p>希望があれば、学生の場合はRA（及び指導教員との共同研究）、企業の場合は技術コンサルティングや共同研究契約としての活動への切り替えを議論します。</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ===== Team ===== -->
+    <section id="team" class="section">
+      <div class="container">
+        <p class="section-eyebrow">Team</p>
+        <h2 class="section-title">運営チーム</h2>
+        <p class="team-org">
+          国立研究開発法人 産業技術総合研究所（AIST）<br>
+          ウェルビーイング実装研究センター 人協調AI・ロボティクス研究チーム
+        </p>
+        <ul class="team-list">
+          <li><span class="team-ja">板寺 駿輝</span><span class="team-en">Shunki Itadera</span></li>
+          <li><span class="team-ja">白倉 尚貴</span><span class="team-en">Naoki Shirakura</span></li>
+          <li><span class="team-ja">Enrique Coronado</span><span class="team-en">&nbsp;</span></li>
+          <li><span class="team-ja">Ixchel Ramirez</span><span class="team-en">&nbsp;</span></li>
+          <li><span class="team-ja">山野辺 夏樹</span><span class="team-en">Natsuki Yamanobe</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="cta">
+      <div class="container cta-inner">
+        <h2>人中心フィジカルAIへの扉を、ひらく。</h2>
+        <p>本ハブが多くの人材に人中心フィジカルAIへの門戸を開き、分野の発展に貢献することを目指しています。</p>
+        <div class="hero-buttons cta-buttons">
+          <a href="https://www.aist.go.jp/aist_j/business/alliance/gijutsukenshu/index.html" class="btn btn-white" target="_blank" rel="noopener">産総研 技術研修制度について</a>
+          <a href="https://github.com/hcp-ai-hub" class="btn btn-outline-white" target="_blank" rel="noopener">GitHub: hcp-ai-hub</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-title">人中心フィジカルAI 実装研究ハブ<br><span>Human-Centered Physical AI Implementation Research Hub</span></p>
+      <p class="footer-copy">&copy; 2026 AIST 人協調AI・ロボティクス研究チーム</p>
+      <a href="#top" class="to-top">↑ ページトップへ</a>
+    </div>
+  </footer>
+
+</body>
 </html>
