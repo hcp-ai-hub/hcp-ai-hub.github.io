@@ -1,30 +1,36 @@
 <!DOCTYPE html>
 <html lang="ja">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>人中心フィジカルAI 実装研究ハブ | Human-Centered Physical AI Implementation Research Hub</title>
-  <meta name="description" content="産総研の技術研修制度を活用し、学生や企業エンジニアを短期的に受け入れ、人中心フィジカルAIの基礎技能習得を支援する「人中心フィジカルAI 実装研究ハブ」の紹介ページです。">
+  <title>人中心フィジカルAI 実装研究ハブ | 産総研 ウェルビーイング実装研究センター</title>
+  <meta name="description"
+    content="産総研 ウェルビーイング実装研究センターが運営する「人中心フィジカルAI 実装研究ハブ」の紹介ページです。技術研修制度を活用し、学生・研究者・企業エンジニアを短期的に受け入れ、人中心フィジカルAIの基礎技能習得を支援します。">
+  <link rel="alternate" hreflang="en" href="index_en.html">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
   <!-- ===== Header ===== -->
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="logo">
-        <span class="logo-mark">HCPAI</span>
-        <span class="logo-text">Hub</span>
+        <!-- チームロゴが決まったら、下の span を <img src="img/team_logo.png" alt="HCPAI Hub" class="logo-img"> に置き換えてください -->
+        <span class="logo-main"><span class="logo-mark">HCPAI</span> <span class="logo-text">Hub</span></span>
+        <span class="logo-sub">産総研 ウェルビーイング実装研究センター</span>
       </a>
       <input type="checkbox" id="nav-toggle" class="nav-toggle">
       <label for="nav-toggle" class="nav-toggle-label" aria-label="メニューを開く"><span></span></label>
       <nav class="site-nav">
         <a href="#background">背景</a>
-        <a href="#purpose">目的</a>
         <a href="#activities">活動内容</a>
         <a href="#flow">参加の流れ</a>
         <a href="#faq">FAQ</a>
         <a href="#team">チーム</a>
+        <a href="#contact" class="nav-cta">お問い合わせ</a>
+        <a href="index_en.html" class="nav-lang" hreflang="en" lang="en">EN</a>
       </nav>
     </div>
   </header>
@@ -35,7 +41,7 @@
     <section class="hero">
       <div class="container hero-inner">
         <div class="hero-text">
-          <p class="hero-eyebrow">AIST / 産業技術総合研究所</p>
+          <p class="hero-eyebrow">産総研 ウェルビーイング実装研究センター</p>
           <h1>人中心フィジカルAI<br>実装研究ハブ</h1>
           <p class="hero-en">Human-Centered Physical AI Implementation Research Hub</p>
           <p class="hero-lead">
@@ -44,8 +50,8 @@
             学生・研究者・企業エンジニアのための短期受入プログラムです。
           </p>
           <div class="hero-buttons">
-            <a href="#activities" class="btn btn-primary">活動内容を見る</a>
-            <a href="https://github.com/hcp-ai-hub" class="btn btn-ghost" target="_blank" rel="noopener">GitHub</a>
+            <a href="#contact" class="btn btn-primary">参加・相談する</a>
+            <a href="#activities" class="btn btn-ghost">活動内容を見る</a>
           </div>
         </div>
         <figure class="hero-visual">
@@ -108,6 +114,10 @@
       <div class="container">
         <p class="section-eyebrow">Purpose</p>
         <h2 class="section-title">目的</h2>
+        <div class="org-banner">
+          <span class="org-banner-label">運営</span>
+          <span class="org-banner-name">産総研 ウェルビーイング実装研究センター<br><small>人協調AI・ロボティクス研究チーム</small></span>
+        </div>
         <p class="section-lead">
           産総研 ウェルビーイング実装研究センター 人協調AI・ロボティクス研究チームでは、
           人とAIロボットの協調・協働を目指した<strong>人中心フィジカルAI</strong>の研究開発を行っています。
@@ -129,17 +139,7 @@
       </div>
     </section>
 
-    <!-- ===== Overview figure ===== -->
-    <section class="section">
-      <div class="container">
-        <p class="section-eyebrow">Overview</p>
-        <h2 class="section-title">ハブの全体像</h2>
-        <figure class="overview-figure">
-          <img src="img/overview.png" alt="人中心フィジカルAI実装研究ハブの概要図：学生・研究者・企業エンジニアが技術研修制度を通じて参加し、基礎技能習得、GitHub公開、継続連携につながる">
-          <figcaption>人中心フィジカルAI 実装研究ハブの概要（一部画像生成AIを用いて作成）</figcaption>
-        </figure>
-      </div>
-    </section>
+
 
     <!-- ===== Activities ===== -->
     <section id="activities" class="section section-tint">
@@ -148,23 +148,48 @@
         <h2 class="section-title">活動内容</h2>
         <div class="activity-grid">
           <article class="card activity activity-blue">
-            <div class="activity-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c2.8.3 5 2.6 5 5.8"/></svg></div>
+            <div class="activity-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none"
+                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="9" cy="8" r="3.2" />
+                <path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6" />
+                <circle cx="17" cy="9" r="2.5" />
+                <path d="M16 14.2c2.8.3 5 2.6 5 5.8" />
+              </svg></div>
             <h3>参加者</h3>
             <p>参加者要件は産総研の技術研修制度に準じます。学生、研究者、企業エンジニア等を想定しています。標準受入期間は1–3か月程度です。</p>
           </article>
           <article class="card activity activity-green">
-            <div class="activity-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21h8"/><path d="M9 21v-4"/><path d="M9 17l3-7"/><path d="M12 10l6-3"/><circle cx="12" cy="10" r="1.6"/><path d="M18 7l1.5 3M18 7l2.5-1.5"/></svg></div>
+            <div class="activity-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none"
+                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 21h8" />
+                <path d="M9 21v-4" />
+                <path d="M9 17l3-7" />
+                <path d="M12 10l6-3" />
+                <circle cx="12" cy="10" r="1.6" />
+                <path d="M18 7l1.5 3M18 7l2.5-1.5" />
+              </svg></div>
             <h3>基礎技能の習得</h3>
             <p>産総研が所有するロボットシステムを用い、人中心フィジカルAIに関する既存技術の実装作業等を通じて、ロボットと人中心フィジカルAIの基礎技能を習得します。作業対象物の持参も可能です。</p>
           </article>
           <article class="card activity activity-navy">
-            <div class="activity-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/><path d="M10 9l-2 2 2 2M14 9l2 2-2 2"/></svg></div>
+            <div class="activity-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none"
+                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="5" width="16" height="11" rx="1.5" />
+                <path d="M2 19h20" />
+                <path d="M10 9l-2 2 2 2M14 9l2 2-2 2" />
+              </svg></div>
             <h3>成果のGitHub公開</h3>
             <p>コード、データセット、学習済みモデル、ドキュメントなどの最終成果物を、研修の最後にGitHubで一般公開することを必須としています。</p>
-            <a href="https://github.com/hcp-ai-hub" class="text-link" target="_blank" rel="noopener">github.com/hcp-ai-hub →</a>
+            <a href="https://github.com/hcp-ai-hub" class="text-link" target="_blank"
+              rel="noopener">github.com/hcp-ai-hub →</a>
           </article>
           <article class="card activity activity-orange">
-            <div class="activity-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 11l4-4 4 2 3-2 3 1 4-1 2 4"/><path d="M6 7v7l5 5 2-1 2 1 3-3 2-5"/><path d="M11 13l2 2M13 11l3 3"/></svg></div>
+            <div class="activity-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="none"
+                stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 11l4-4 4 2 3-2 3 1 4-1 2 4" />
+                <path d="M6 7v7l5 5 2-1 2 1 3-3 2-5" />
+                <path d="M11 13l2 2M13 11l3 3" />
+              </svg></div>
             <h3>継続連携</h3>
             <p>研修終了後も研究開発の継続を希望する場合、学生はRA（及び指導教員との共同研究）、企業は技術コンサルティングや共同研究契約への切り替えを議論します。</p>
           </article>
@@ -178,23 +203,28 @@
         <p class="section-eyebrow">Flow</p>
         <h2 class="section-title">参加の流れ</h2>
         <ol class="flow">
-          <li class="flow-step">
+          <li class="flow-step flow-step-start">
             <span class="flow-num">STEP 1</span>
+            <h3>まずはご相談</h3>
+            <p>参加を検討中の方は、<a href="#contact">お問い合わせ</a>からお気軽にご連絡ください。</p>
+          </li>
+          <li class="flow-step">
+            <span class="flow-num">STEP 2</span>
             <h3>技術研修として受入</h3>
             <p>産総研の技術研修制度のもとで、大学・研究所・企業から参加者を受け入れます。</p>
           </li>
           <li class="flow-step">
-            <span class="flow-num">STEP 2</span>
+            <span class="flow-num">STEP 3</span>
             <h3>実機での実装研修</h3>
             <p>1–3か月程度、ロボットシステムを用いて既存技術の実装に取り組みます。</p>
           </li>
           <li class="flow-step">
-            <span class="flow-num">STEP 3</span>
+            <span class="flow-num">STEP 4</span>
             <h3>成果をGitHubで公開</h3>
             <p>コード・データセット・モデル・ドキュメントを研修最後に一般公開します。</p>
           </li>
           <li class="flow-step">
-            <span class="flow-num">STEP 4</span>
+            <span class="flow-num">STEP 5</span>
             <h3>継続連携（希望者）</h3>
             <p>RA、共同研究、技術コンサルティングなどへの移行を議論します。</p>
           </li>
@@ -202,7 +232,7 @@
       </div>
     </section>
 
-    <!-- ===== FAQ (CSS-only accordion using details/summary) ===== -->
+    <!-- ===== FAQ ===== -->
     <section id="faq" class="section section-tint">
       <div class="container container-narrow">
         <p class="section-eyebrow">FAQ</p>
@@ -227,6 +257,10 @@
           <summary>研修終了後も研究を続けられますか？</summary>
           <p>希望があれば、学生の場合はRA（及び指導教員との共同研究）、企業の場合は技術コンサルティングや共同研究契約としての活動への切り替えを議論します。</p>
         </details>
+        <details class="faq-item">
+          <summary>まだ具体的なテーマが決まっていなくても相談できますか？</summary>
+          <p>はい。興味のある分野や身につけたい技術をお知らせいただければ、内容を一緒に検討します。まずは<a href="#contact">お問い合わせ</a>からご連絡ください。</p>
+        </details>
       </div>
     </section>
 
@@ -237,7 +271,7 @@
         <h2 class="section-title">運営チーム</h2>
         <p class="team-org">
           国立研究開発法人 産業技術総合研究所（AIST）<br>
-          ウェルビーイング実装研究センター 人協調AI・ロボティクス研究チーム
+          <strong class="team-center">ウェルビーイング実装研究センター</strong> 人協調AI・ロボティクス研究チーム
         </p>
         <ul class="team-list">
           <li><span class="team-ja">板寺 駿輝</span><span class="team-en">Shunki Itadera</span></li>
@@ -246,17 +280,42 @@
           <li><span class="team-ja">Ixchel Ramirez</span><span class="team-en">&nbsp;</span></li>
           <li><span class="team-ja">山野辺 夏樹</span><span class="team-en">Natsuki Yamanobe</span></li>
         </ul>
+        <div class="team-links">
+          <!-- TODO: チームのウェブページURLに差し替えてください -->
+          <!-- <a href="#" class="btn btn-ghost">チームのウェブページ →</a> -->
+          <a href="https://www.aist.go.jp/" class="btn btn-ghost" target="_blank" rel="noopener">産総研 公式サイト →</a>
+        </div>
       </div>
     </section>
 
-    <!-- ===== CTA ===== -->
-    <section class="cta">
-      <div class="container cta-inner">
-        <h2>人中心フィジカルAIへの扉を、ひらく。</h2>
-        <p>本ハブが多くの人材に人中心フィジカルAIへの門戸を開き、分野の発展に貢献することを目指しています。</p>
-        <div class="hero-buttons cta-buttons">
-          <a href="https://www.aist.go.jp/aist_j/business/alliance/gijutsukenshu/index.html" class="btn btn-white" target="_blank" rel="noopener">産総研 技術研修制度について</a>
-          <a href="https://github.com/hcp-ai-hub" class="btn btn-outline-white" target="_blank" rel="noopener">GitHub: hcp-ai-hub</a>
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="contact">
+      <div class="container contact-inner">
+        <div class="contact-text">
+          <p class="section-eyebrow section-eyebrow-light">Contact</p>
+          <h2>参加・ご相談はこちらへ</h2>
+          <p class="contact-lead">
+            「興味がある」「自分のテーマでも参加できるか知りたい」など、<br class="pc-only">
+            検討段階でも構いません。まずはお気軽にご連絡ください。
+          </p>
+          <div class="contact-box">
+            <span class="contact-label">お問い合わせ先</span>
+            <span class="contact-name">人中心フィジカルAI 実装研究ハブ 事務局</span>
+            <!-- TODO: 実際の連絡先メールアドレスに差し替えてください（href と表示テキストの両方） -->
+            <a href="mailto:hcpai-hub@example.com" class="contact-mail">hcpai-hub@example.com</a>
+          </div>
+        </div>
+        <div class="contact-card">
+          <h3>ご連絡の際にお知らせください</h3>
+          <ul class="checklist">
+            <li>お名前・ご所属</li>
+            <li>ご身分（学生／研究者／企業エンジニア など）</li>
+            <li>参加希望の時期・期間</li>
+            <li>取り組みたいテーマや関心のある技術</li>
+          </ul>
+          <p class="contact-note">内容を確認のうえ、担当者からご連絡します。技術研修の手続きについてもご案内します。</p>
+          <a href="https://www.aist.go.jp/aist_j/business/alliance/gijutsukenshu/index.html"
+            class="text-link text-link-light" target="_blank" rel="noopener">産総研 技術研修制度について →</a>
         </div>
       </div>
     </section>
@@ -265,12 +324,29 @@
 
   <!-- ===== Footer ===== -->
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <p class="footer-title">人中心フィジカルAI 実装研究ハブ<br><span>Human-Centered Physical AI Implementation Research Hub</span></p>
+    <div class="container">
+      <div class="footer-logos">
+        <!-- TODO: 決まったらロゴ画像に差し替え 例) <img src="img/team_logo.png" alt="HCPAI Hub ロゴ"> -->
+        <!-- <span class="logo-slot">Team Logo</span> -->
+        <a href="https://www.aist.go.jp/"><img src="img/aist_logo_jp_t.png" alt="産業技術総合研究所"></a>
+        <!-- <span class="logo-slot">AIST Logo</span> -->
+      </div>
+      <div class="footer-inner">
+        <p class="footer-title">
+          人中心フィジカルAI 実装研究ハブ<br>
+          <span>国立研究開発法人 産業技術総合研究所 ウェルビーイング実装研究センター<br>人協調AI・ロボティクス研究チーム</span>
+        </p>
+        <nav class="footer-nav">
+          <a href="#contact">お問い合わせ</a>
+          <a href="#">チームのウェブページ</a>
+          <a href="https://github.com/hcp-ai-hub" target="_blank" rel="noopener">GitHub</a>
+          <a href="index_en.html" hreflang="en" lang="en">English</a>
+        </nav>
+      </div>
       <p class="footer-copy">&copy; 2026 AIST 人協調AI・ロボティクス研究チーム</p>
-      <a href="#top" class="to-top">↑ ページトップへ</a>
     </div>
   </footer>
 
 </body>
+
 </html>
